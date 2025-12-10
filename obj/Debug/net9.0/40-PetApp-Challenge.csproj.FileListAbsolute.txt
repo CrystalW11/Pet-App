@@ -1,0 +1,14 @@
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\40-PetApp-Challenge\bin\Debug\net9.0\40-PetApp-Challenge.exe
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\40-PetApp-Challenge\bin\Debug\net9.0\40-PetApp-Challenge.deps.json
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\40-PetApp-Challenge\bin\Debug\net9.0\40-PetApp-Challenge.runtimeconfig.json
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\40-PetApp-Challenge\bin\Debug\net9.0\40-PetApp-Challenge.dll
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\40-PetApp-Challenge\bin\Debug\net9.0\40-PetApp-Challenge.pdb
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\40-PetApp-Challenge\obj\Debug\net9.0\40-PetApp-Challenge.GeneratedMSBuildEditorConfig.editorconfig
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\40-PetApp-Challenge\obj\Debug\net9.0\40-PetApp-Challenge.AssemblyInfoInputs.cache
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\40-PetApp-Challenge\obj\Debug\net9.0\40-PetApp-Challenge.AssemblyInfo.cs
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\40-PetApp-Challenge\obj\Debug\net9.0\40-PetApp-Challenge.csproj.CoreCompileInputs.cache
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\40-PetApp-Challenge\obj\Debug\net9.0\40-PetApp-Challenge.dll
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\40-PetApp-Challenge\obj\Debug\net9.0\refint\40-PetApp-Challenge.dll
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\40-PetApp-Challenge\obj\Debug\net9.0\40-PetApp-Challenge.pdb
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\40-PetApp-Challenge\obj\Debug\net9.0\40-PetApp-Challenge.genruntimeconfig.cache
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\40-PetApp-Challenge\obj\Debug\net9.0\ref\40-PetApp-Challenge.dll
