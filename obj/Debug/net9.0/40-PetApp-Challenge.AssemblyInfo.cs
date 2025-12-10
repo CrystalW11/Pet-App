@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("40-PetApp-Challenge")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8b3906df5519b1e0d911bd35f624d1fc26b807c7")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a454e6a7de67239093d4c200c9beab4e454a3c09")]
 [assembly: System.Reflection.AssemblyProductAttribute("40-PetApp-Challenge")]
 [assembly: System.Reflection.AssemblyTitleAttribute("40-PetApp-Challenge")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

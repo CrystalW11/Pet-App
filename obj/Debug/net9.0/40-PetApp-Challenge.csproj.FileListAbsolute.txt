@@ -12,3 +12,4 @@ D:\coding_dojo\C_Sharp\C#\CsharpProjects\40-PetApp-Challenge\obj\Debug\net9.0\re
 D:\coding_dojo\C_Sharp\C#\CsharpProjects\40-PetApp-Challenge\obj\Debug\net9.0\40-PetApp-Challenge.pdb
 D:\coding_dojo\C_Sharp\C#\CsharpProjects\40-PetApp-Challenge\obj\Debug\net9.0\40-PetApp-Challenge.genruntimeconfig.cache
 D:\coding_dojo\C_Sharp\C#\CsharpProjects\40-PetApp-Challenge\obj\Debug\net9.0\ref\40-PetApp-Challenge.dll
+D:\coding_dojo\C_Sharp\C#\CsharpProjects\40-PetApp-Challenge\obj\Debug\net9.0\40-PetApp-Challenge.sourcelink.json
